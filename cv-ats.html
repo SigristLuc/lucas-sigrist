@@ -8,9 +8,10 @@
     <title>Lucas Sigrist - Analista de Infraestrutura</title>
     <!--
         CV de candidatura (ATS): uma coluna, sem ícones, sem tabelas, máximo 2 páginas.
-        Versão conforme a vaga: ?vaga=infra (padrão), ?vaga=redes ou ?vaga=devops. Idioma: ?lang=en.
+        Versão conforme a vaga: ?vaga=infra (padrão), redes, devops, seguranca ou monitoramento. Idioma: ?lang=en.
         A vaga muda o título, o resumo e a ordem das competências e dos bullets (data-ordem="redes:1 devops:3";
-        sem atributo, o item segue a ordem do HTML depois dos numerados). class="sem-redes" etc. esconde o item naquela vaga.
+        sem atributo, o item segue a ordem do HTML depois dos numerados). class="sem-redes" esconde o item naquela vaga;
+        class="so-redes" mostra o item só naquela vaga (usado nos resumos).
         Ao imprimir, desmarque "Cabeçalhos e rodapés" para não sair URL, data e número de página.
     -->
     <style>
@@ -186,14 +187,23 @@
 
         body.vaga-infra .vaga-infra,
         body.vaga-redes .vaga-redes,
-        body.vaga-devops .vaga-devops {
+        body.vaga-devops .vaga-devops,
+        body.vaga-seguranca .vaga-seguranca,
+        body.vaga-monitoramento .vaga-monitoramento {
             display: inline;
         }
 
         /* Conteúdo que não serve para aquela vaga: sai da tela e do PDF */
         body.vaga-infra .sem-infra,
         body.vaga-redes .sem-redes,
-        body.vaga-devops .sem-devops {
+        body.vaga-devops .sem-devops,
+        body.vaga-seguranca .sem-seguranca,
+        body.vaga-monitoramento .sem-monitoramento,
+        body:not(.vaga-infra) .so-infra,
+        body:not(.vaga-redes) .so-redes,
+        body:not(.vaga-devops) .so-devops,
+        body:not(.vaga-seguranca) .so-seguranca,
+        body:not(.vaga-monitoramento) .so-monitoramento {
             display: none !important;
         }
     </style>
@@ -211,6 +221,8 @@
                 <span class="vaga vaga-infra"><span class="pt">Analista de Infraestrutura | Cloud, Redes e Segurança</span><span class="en">Infrastructure Analyst | Cloud, Networking &amp; Security</span></span>
                 <span class="vaga vaga-redes"><span class="pt">Analista de Redes e Segurança</span><span class="en">Network &amp; Security Analyst</span></span>
                 <span class="vaga vaga-devops"><span class="pt">Analista DevOps / Cloud | Terraform e CI/CD</span><span class="en">DevOps / Cloud Analyst | Terraform &amp; CI/CD</span></span>
+                <span class="vaga vaga-seguranca"><span class="pt">Analista de Segurança da Informação | Redes e Resposta a Incidentes</span><span class="en">Information Security Analyst | Network Security &amp; Incident Response</span></span>
+                <span class="vaga vaga-monitoramento"><span class="pt">Analista de Monitoramento e Observabilidade | Redes e Infraestrutura</span><span class="en">Monitoring &amp; Observability Analyst | Network &amp; Infrastructure</span></span>
             </div>
             <p class="contact">Americana – SP · (19) 99628-3457 · <a href="mailto:sigrist@live.com">sigrist@live.com</a></p>
             <p class="contact"><a href="https://www.linkedin.com/in/lucassigrist/">linkedin.com/in/lucassigrist</a> · <a href="https://github.com/SigristLuc">github.com/SigristLuc</a> · <a href="https://sigristluc.github.io/lucas-sigrist/">sigristluc.github.io/lucas-sigrist</a></p>
@@ -219,57 +231,84 @@
         <section>
             <h2><span class="pt">Resumo</span><span class="en">Summary</span></h2>
             <!-- Infraestrutura (padrão) -->
-            <p class="summary pt sem-redes sem-devops">Profissional de infraestrutura e segurança, atuando em TI desde 2016. Hoje atuo na infraestrutura
+            <p class="summary pt so-infra">Profissional de infraestrutura e segurança, atuando em TI desde 2016. Hoje atuo na infraestrutura
                 de uma rede varejista com mais de 450 filiais, cuidando de redes e SD-WAN, firewall, monitoramento,
                 backup e resposta a incidentes em ambiente híbrido (VMware, AWS e Azure).</p>
-            <p class="summary pt sem-redes sem-devops">Tenho experiência com infraestrutura como código, CI/CD, virtualização, gestão de identidades
+            <p class="summary pt so-infra">Tenho experiência com infraestrutura como código, CI/CD, virtualização, gestão de identidades
                 (Active Directory e Entra ID) e automação com Python, Shell e PowerShell. Desenvolvo ferramentas internas
                 que reduzem trabalho manual, aceleram o diagnóstico de problemas e diminuem o risco operacional.</p>
-            <p class="summary en sem-redes sem-devops">Infrastructure and security professional working in IT since 2016. I currently support the
+            <p class="summary en so-infra">Infrastructure and security professional working in IT since 2016. I currently support the
                 infrastructure of a retail chain with 450+ branches, covering networking and SD-WAN, firewalls,
                 monitoring, backup, and incident response in a hybrid environment (VMware, AWS, and Azure).</p>
-            <p class="summary en sem-redes sem-devops">Experienced with infrastructure as code, CI/CD, virtualization, identity management (Active
+            <p class="summary en so-infra">Experienced with infrastructure as code, CI/CD, virtualization, identity management (Active
                 Directory and Entra ID), and automation with Python, Shell, and PowerShell. I build internal tools that
                 cut manual work, speed up troubleshooting, and lower operational risk.</p>
 
             <!-- Redes e segurança -->
-            <p class="summary pt sem-infra sem-devops">Profissional de redes e segurança, atuando em TI desde 2016. Hoje atuo na segurança
+            <p class="summary pt so-redes">Profissional de redes e segurança, atuando em TI desde 2016. Hoje atuo na segurança
                 e na conectividade de uma rede varejista com mais de 450 filiais, cuidando de SD-WAN, firewalls, VPN,
                 centralização de logs, monitoramento e resposta a incidentes.</p>
-            <p class="summary pt sem-infra sem-devops">Tenho experiência com switching e segmentação de rede (VLANs), gestão de identidades
+            <p class="summary pt so-redes">Tenho experiência com switching e segmentação de rede (VLANs), gestão de identidades
                 (Active Directory e Entra ID), backup e automação com Python, Shell e PowerShell. Desenvolvo ferramentas
                 internas que reduzem trabalho manual, aceleram o diagnóstico de problemas e diminuem o risco operacional.</p>
-            <p class="summary en sem-infra sem-devops">Network and security professional working in IT since 2016. I currently support the
+            <p class="summary en so-redes">Network and security professional working in IT since 2016. I currently support the
                 security and connectivity of a retail chain with 450+ branches, covering SD-WAN, firewalls, VPN,
                 centralized logging, monitoring, and incident response.</p>
-            <p class="summary en sem-infra sem-devops">Experienced with switching and network segmentation (VLANs), identity management (Active
+            <p class="summary en so-redes">Experienced with switching and network segmentation (VLANs), identity management (Active
                 Directory and Entra ID), backup, and automation with Python, Shell, and PowerShell. I build internal tools
                 that cut manual work, speed up troubleshooting, and lower operational risk.</p>
 
             <!-- DevOps / Cloud -->
-            <p class="summary pt sem-infra sem-redes">Profissional de infraestrutura com foco em DevOps e cloud, atuando em TI desde 2016.
+            <p class="summary pt so-devops">Profissional de infraestrutura com foco em DevOps e cloud, atuando em TI desde 2016.
                 Automatizo o provisionamento com Terraform e pipelines de CI/CD (GitHub Actions e Azure DevOps) em ambiente
                 híbrido (VMware, AWS e Azure), hoje na infraestrutura de uma rede varejista com mais de 450 filiais.</p>
-            <p class="summary pt sem-infra sem-redes">Desenvolvo ferramentas internas em Python e as mantenho em produção com Docker, testes
+            <p class="summary pt so-devops">Desenvolvo ferramentas internas em Python e as mantenho em produção com Docker, testes
                 automatizados e deploy contínuo. Tenho experiência com monitoramento, backup, gestão de identidades
                 (Active Directory e Entra ID) e automação com Shell e PowerShell.</p>
-            <p class="summary en sem-infra sem-redes">Infrastructure professional focused on DevOps and cloud, working in IT since 2016. I automate
+            <p class="summary en so-devops">Infrastructure professional focused on DevOps and cloud, working in IT since 2016. I automate
                 provisioning with Terraform and CI/CD pipelines (GitHub Actions and Azure DevOps) across a hybrid
                 environment (VMware, AWS, and Azure), currently supporting the infrastructure of a retail chain with 450+ branches.</p>
-            <p class="summary en sem-infra sem-redes">I build internal Python tools and run them in production with Docker, automated tests, and
+            <p class="summary en so-devops">I build internal Python tools and run them in production with Docker, automated tests, and
                 continuous deployment. Also experienced with monitoring, backup, identity management (Active Directory
                 and Entra ID), and automation with Shell and PowerShell.</p>
+
+            <!-- Segurança da informação -->
+            <p class="summary pt so-seguranca">Profissional de segurança e infraestrutura, atuando em TI desde 2016. Hoje atuo na segurança
+                de uma rede varejista com mais de 450 filiais, centralizando logs de firewall, investigando incidentes e
+                monitorando ameaças externas como vazamento de credenciais e uso indevido da marca.</p>
+            <p class="summary pt so-seguranca">Tenho experiência com firewalls e VPN, gestão de identidades e acessos (Active Directory e
+                Entra ID, com acesso condicional), backup imutável e hardening de servidores. Desenvolvo automações em Python,
+                Shell e PowerShell que reduzem trabalho manual e diminuem o risco operacional.</p>
+            <p class="summary en so-seguranca">Security and infrastructure professional working in IT since 2016. I currently handle
+                security for a retail chain with 450+ branches, centralizing firewall logs, investigating incidents, and
+                monitoring external threats such as leaked credentials and brand abuse.</p>
+            <p class="summary en so-seguranca">Experienced with firewalls and VPN, identity and access management (Active Directory and
+                Entra ID, including conditional access), immutable backups, and server hardening. I build Python, Shell, and
+                PowerShell automations that cut manual work and lower operational risk.</p>
+
+            <!-- Monitoramento e observabilidade -->
+            <p class="summary pt so-monitoramento">Profissional de infraestrutura com foco em monitoramento e observabilidade, atuando em TI
+                desde 2016. Hoje cuido do monitoramento de uma rede varejista com mais de 450 filiais, do SD-WAN das lojas
+                aos switches, firewalls, Wi-Fi e ambiente VMware, identificando falhas e degradação antes que afetem a operação.</p>
+            <p class="summary pt so-monitoramento">Construo monitoramento sob medida (SNMP, Syslog e APIs de fabricantes) e ajusto os
+                alertas para que sejam poucos e acionáveis. Tenho experiência com Datadog, automação em Python e Shell,
+                backup e resposta a incidentes.</p>
+            <p class="summary en so-monitoramento">Infrastructure professional focused on monitoring and observability, working in IT since
+                2016. I currently handle monitoring for a retail chain with 450+ branches, from branch SD-WAN to switches,
+                firewalls, Wi-Fi, and the VMware environment, catching failures and degradation before they affect operations.</p>
+            <p class="summary en so-monitoramento">I build custom monitoring (SNMP, Syslog, and vendor APIs) and tune it so alerts stay few
+                and actionable. Also experienced with Datadog, Python and Shell automation, backup, and incident response.</p>
         </section>
 
         <section>
             <h2><span class="pt">Competências técnicas</span><span class="en">Technical skills</span></h2>
             <ul class="skills" data-ordenar>
-                <li data-ordem="redes:4 devops:2"><strong><span class="pt">Cloud e virtualização:</span><span class="en">Cloud and virtualization:</span></strong> AWS, Azure, GCP, VMware vSphere/ESXi, Hyper-V, Docker</li>
-                <li data-ordem="redes:1 devops:5"><strong><span class="pt">Redes e segurança:</span><span class="en">Networking and security:</span></strong> <span class="pt">Firewall</span><span class="en">Firewalls</span> (Fortinet, Sophos), SD-WAN, VPN, Cisco, Aruba, HP, VLANs, Zero Trust, <span class="pt">análise de logs, resposta a incidentes, hardening</span><span class="en">log analysis, incident response, hardening</span></li>
-                <li data-ordem="redes:3 devops:3"><strong><span class="pt">Sistemas:</span><span class="en">Systems:</span></strong> Linux (RHEL, Debian, Rocky), Windows Server, Active Directory, Entra ID, Microsoft 365</li>
-                <li data-ordem="redes:5 devops:1"><strong><span class="pt">Automação e IaC:</span><span class="en">Automation and IaC:</span></strong> Terraform, CI/CD (GitHub Actions, Azure DevOps), Git, Python, Shell, PowerShell</li>
-                <li data-ordem="redes:2 devops:4"><strong><span class="pt">Monitoramento e backup:</span><span class="en">Monitoring and backup:</span></strong> Datadog, SNMP, Syslog, Veeam Backup &amp; Replication</li>
-                <li><strong><span class="pt">Processos:</span><span class="en">Processes:</span></strong> ITIL, <span class="pt">gestão de mudanças e incidentes</span><span class="en">change and incident management</span>, Datto RMM, Autotask</li>
+                <li data-ordem="redes:4 devops:2 seguranca:5 monitoramento:5"><strong><span class="pt">Cloud e virtualização:</span><span class="en">Cloud and virtualization:</span></strong> AWS, Azure, GCP, VMware vSphere/ESXi, Hyper-V, Docker</li>
+                <li data-ordem="redes:1 devops:5 seguranca:1 monitoramento:2"><strong><span class="pt">Redes e segurança:</span><span class="en">Networking and security:</span></strong> <span class="pt">Firewall</span><span class="en">Firewalls</span> (Fortinet, Sophos), SD-WAN, VPN, Cisco, Aruba, HP, VLANs, Zero Trust, <span class="pt">análise de logs, resposta a incidentes, hardening</span><span class="en">log analysis, incident response, hardening</span></li>
+                <li data-ordem="redes:3 devops:3 seguranca:3 monitoramento:3"><strong><span class="pt">Sistemas:</span><span class="en">Systems:</span></strong> Linux (RHEL, Debian, Rocky), Windows Server, Active Directory, Entra ID, Microsoft 365</li>
+                <li data-ordem="redes:5 devops:1 seguranca:6 monitoramento:4"><strong><span class="pt">Automação e IaC:</span><span class="en">Automation and IaC:</span></strong> Terraform, CI/CD (GitHub Actions, Azure DevOps), Git, Python, Shell, PowerShell</li>
+                <li data-ordem="redes:2 devops:4 seguranca:2 monitoramento:1"><strong><span class="pt">Monitoramento e backup:</span><span class="en">Monitoring and backup:</span></strong> Datadog, SNMP, Syslog, Veeam Backup &amp; Replication</li>
+                <li data-ordem="seguranca:4 monitoramento:6"><strong><span class="pt">Processos:</span><span class="en">Processes:</span></strong> ITIL, <span class="pt">gestão de mudanças e incidentes</span><span class="en">change and incident management</span>, Datto RMM, Autotask</li>
                 <li><strong><span class="pt">Em estudo:</span><span class="en">Currently learning:</span></strong> Kubernetes, Ansible</li>
             </ul>
         </section>
@@ -283,35 +322,35 @@
                     <div class="job-date"><span class="pt">Fev 2025 – atual</span><span class="en">Feb 2025 – present</span></div>
                 </div>
                 <ul data-ordenar>
-                    <li data-ordem="redes:1 devops:4">
+                    <li data-ordem="redes:1 devops:4 seguranca:5 monitoramento:2">
                         <span class="pt">Implantei o monitoramento da rede SD-WAN de uma rede varejista com mais de 450 filiais, identificando falhas e degradação de links antes que afetassem as lojas.</span>
                         <span class="en">Rolled out SD-WAN monitoring for a retail chain with 450+ branches, catching failures and link degradation before they affected the stores.</span>
                     </li>
-                    <li data-ordem="redes:5 devops:2">
+                    <li data-ordem="redes:5 devops:2 seguranca:7 monitoramento:1">
                         <span class="pt">Desenvolvi uma plataforma interna de monitoramento, em produção, que reúne em um só painel switches de cinco fabricantes, firewalls, Wi-Fi e o ambiente VMware (114 VMs), filtrando cerca de 68 mil eventos diários em cerca de 212 alertas relevantes.</span>
                         <span class="en">Developed an internal monitoring platform, now in production, that brings switches from five vendors, firewalls, Wi-Fi, and the VMware environment (114 VMs) into one dashboard, filtering about 68,000 daily events down to about 212 relevant alerts.</span>
                     </li>
-                    <li data-ordem="redes:2 devops:6">
+                    <li data-ordem="redes:2 devops:6 seguranca:1 monitoramento:3">
                         <span class="pt">Centralizei os logs de firewall de todas as filiais em uma única plataforma, com alertas, relatórios e retenção para auditoria, e conduzo a investigação de incidentes de segurança.</span>
                         <span class="en">Centralized firewall logs from every branch into a single platform with alerts, reports, and audit retention, and I lead security incident investigations.</span>
                     </li>
-                    <li class="sem-devops" data-ordem="redes:4">
+                    <li class="sem-devops sem-monitoramento" data-ordem="redes:4 seguranca:2">
                         <span class="pt">Monitoro ameaças externas (vazamento de credenciais, exposição na internet e uso indevido da marca) e trato cada ocorrência até a correção.</span>
                         <span class="en">Monitor external threats (leaked credentials, internet exposure, and brand abuse) and handle each case through to remediation.</span>
                     </li>
-                    <li data-ordem="redes:3 devops:7">
+                    <li data-ordem="redes:3 devops:7 seguranca:3 monitoramento:6">
                         <span class="pt">Modernizei o acesso remoto (VPN) e a autenticação dos usuários, com acesso segmentado por perfil e menor superfície de ataque.</span>
                         <span class="en">Modernized remote access (VPN) and user authentication, with role-based segmented access and a smaller attack surface.</span>
                     </li>
-                    <li data-ordem="redes:8 devops:1">
+                    <li class="sem-seguranca" data-ordem="redes:8 devops:1 monitoramento:7">
                         <span class="pt">Automatizei com Terraform a criação de servidores no VMware e a infraestrutura na AWS, com pipeline de CI/CD e sem credenciais fixas, substituindo processos manuais.</span>
                         <span class="en">Automated VMware server provisioning and AWS infrastructure with Terraform, delivered through a CI/CD pipeline with no static credentials, replacing manual processes.</span>
                     </li>
-                    <li data-ordem="redes:6 devops:5">
+                    <li data-ordem="redes:6 devops:5 seguranca:4 monitoramento:5">
                         <span class="pt">Administro backup imutável com Veeam, garantindo a recuperação dos sistemas críticos dentro dos prazos definidos (RTO e RPO).</span>
                         <span class="en">Manage immutable Veeam backups, ensuring critical systems can be recovered within agreed RTO and RPO targets.</span>
                     </li>
-                    <li data-ordem="redes:7 devops:3">
+                    <li data-ordem="redes:7 devops:3 seguranca:6 monitoramento:4">
                         <span class="pt">Criei ferramentas e scripts usados no dia a dia da operação: backup automático das configurações de firewall, gestão de mudanças (ITIL) com aprovação por e-mail e análise automatizada de logs de banco de dados.</span>
                         <span class="en">Built tools and scripts the operations team uses daily: automated firewall configuration backups, an ITIL change management system with email approvals, and automated database log analysis.</span>
                     </li>
@@ -324,23 +363,23 @@
                     <div class="job-date"><span class="pt">Jan 2023 – Fev 2025</span><span class="en">Jan 2023 – Feb 2025</span></div>
                 </div>
                 <ul data-ordenar>
-                    <li data-ordem="redes:4 devops:1">
+                    <li data-ordem="redes:4 devops:1 seguranca:4 monitoramento:4">
                         <span class="pt">Implantei do zero o CI/CD de um cliente no Azure DevOps, trocando o deploy manual por entrega automatizada em containers no Azure; o tempo de publicação caiu de horas para minutos.</span>
                         <span class="en">Built a client's CI/CD from scratch on Azure DevOps, replacing manual deploys with automated container delivery on Azure; release time dropped from hours to minutes.</span>
                     </li>
-                    <li class="sem-redes" data-ordem="devops:2">
+                    <li class="sem-redes sem-seguranca sem-monitoramento" data-ordem="devops:2">
                         <span class="pt">Conduzi projetos de nuvem em AWS, Azure e GCP para clientes da consultoria.</span>
                         <span class="en">Delivered cloud projects across AWS, Azure, and GCP for the consultancy's clients.</span>
                     </li>
-                    <li data-ordem="redes:2 devops:3">
+                    <li data-ordem="redes:2 devops:3 seguranca:1 monitoramento:3">
                         <span class="pt">Centralizei a gestão de identidades e acessos em ambiente híbrido (Active Directory e Entra ID), com controle por perfil e acesso condicional.</span>
                         <span class="en">Centralized identity and access management in a hybrid environment (Active Directory and Entra ID), with role-based access control and conditional access.</span>
                     </li>
-                    <li data-ordem="redes:1 devops:5">
+                    <li data-ordem="redes:1 devops:5 seguranca:2 monitoramento:2">
                         <span class="pt">Projetei e configurei a rede corporativa (switches core, VLANs e segmentação) de clientes com múltiplas unidades.</span>
                         <span class="en">Designed and configured corporate networks (core switching, VLANs, and segmentation) for multi-site clients.</span>
                     </li>
-                    <li data-ordem="redes:3 devops:4">
+                    <li data-ordem="redes:3 devops:4 seguranca:3 monitoramento:1">
                         <span class="pt">Atendi clientes em modelo de serviço gerenciado (MSP), com monitoramento remoto e chamados no padrão ITIL, reduzindo o tempo de resposta a incidentes.</span>
                         <span class="en">Supported managed service (MSP) clients with remote monitoring and ITIL-based ticketing, reducing incident response time.</span>
                     </li>
@@ -390,7 +429,9 @@
         var TITULOS = {
             infra: { pt: 'Analista de Infraestrutura', en: 'Infrastructure Analyst' },
             redes: { pt: 'Analista de Redes e Segurança', en: 'Network & Security Analyst' },
-            devops: { pt: 'Analista DevOps - Cloud', en: 'DevOps - Cloud Analyst' }
+            devops: { pt: 'Analista DevOps - Cloud', en: 'DevOps - Cloud Analyst' },
+            seguranca: { pt: 'Analista de Seguranca da Informacao', en: 'Information Security Analyst' },
+            monitoramento: { pt: 'Analista de Monitoramento e Observabilidade', en: 'Monitoring and Observability Analyst' }
         };
 
         function vagaAtual() {
@@ -416,7 +457,8 @@
         function aplicar(lang) {
             var body = document.body;
             ordenar(vagaAtual());
-            body.classList.remove('lang-pt', 'lang-en', 'vaga-infra', 'vaga-redes', 'vaga-devops');
+            body.classList.remove('lang-pt', 'lang-en');
+            Object.keys(TITULOS).forEach(function (v) { body.classList.remove('vaga-' + v); });
             body.classList.add('lang-' + lang, 'vaga-' + vagaAtual());
             document.documentElement.lang = (lang === 'pt') ? 'pt-BR' : 'en';
             document.getElementById('lang-btn').textContent = (lang === 'pt') ? 'EN' : 'PT';
