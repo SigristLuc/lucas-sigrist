@@ -232,13 +232,13 @@
             <h2><span class="pt">Resumo</span><span class="en">Summary</span></h2>
             <!-- Infraestrutura (padrão) -->
             <p class="summary pt so-infra">Profissional de infraestrutura e segurança, atuando em TI desde 2016. Hoje atuo na infraestrutura
-                de uma rede varejista com mais de 450 filiais, cuidando de redes e SD-WAN, firewall, monitoramento,
+                de uma rede varejista com mais de 450 filiais, cuidando de redes e SD-WAN, firewall, SIEM, monitoramento,
                 backup e resposta a incidentes em ambiente híbrido (VMware, AWS e Azure).</p>
             <p class="summary pt so-infra">Tenho experiência com infraestrutura como código, CI/CD, virtualização, gestão de identidades
                 (Active Directory e Entra ID) e automação com Python, Shell e PowerShell. Desenvolvo ferramentas internas
                 que reduzem trabalho manual, aceleram o diagnóstico de problemas e diminuem o risco operacional.</p>
             <p class="summary en so-infra">Infrastructure and security professional working in IT since 2016. I currently support the
-                infrastructure of a retail chain with 450+ branches, covering networking and SD-WAN, firewalls,
+                infrastructure of a retail chain with 450+ branches, covering networking and SD-WAN, firewalls, SIEM,
                 monitoring, backup, and incident response in a hybrid environment (VMware, AWS, and Azure).</p>
             <p class="summary en so-infra">Experienced with infrastructure as code, CI/CD, virtualization, identity management (Active
                 Directory and Entra ID), and automation with Python, Shell, and PowerShell. I build internal tools that
@@ -247,14 +247,14 @@
             <!-- Redes e segurança -->
             <p class="summary pt so-redes">Profissional de redes e segurança, atuando em TI desde 2016. Hoje atuo na segurança
                 e na conectividade de uma rede varejista com mais de 450 filiais, cuidando de SD-WAN, firewalls, VPN,
-                centralização de logs, monitoramento e resposta a incidentes.</p>
-            <p class="summary pt so-redes">Tenho experiência com switching e segmentação de rede (VLANs), gestão de identidades
+                centralização de logs (SIEM), monitoramento e resposta a incidentes.</p>
+            <p class="summary pt so-redes">Tenho experiência com switching e segmentação de rede (VLANs), política de saída restritiva para servidores, gestão de identidades
                 (Active Directory e Entra ID), backup e automação com Python, Shell e PowerShell. Desenvolvo ferramentas
                 internas que reduzem trabalho manual, aceleram o diagnóstico de problemas e diminuem o risco operacional.</p>
             <p class="summary en so-redes">Network and security professional working in IT since 2016. I currently support the
                 security and connectivity of a retail chain with 450+ branches, covering SD-WAN, firewalls, VPN,
-                centralized logging, monitoring, and incident response.</p>
-            <p class="summary en so-redes">Experienced with switching and network segmentation (VLANs), identity management (Active
+                centralized logging (SIEM), monitoring, and incident response.</p>
+            <p class="summary en so-redes">Experienced with switching and network segmentation (VLANs), default-deny egress for servers, identity management (Active
                 Directory and Entra ID), backup, and automation with Python, Shell, and PowerShell. I build internal tools
                 that cut manual work, speed up troubleshooting, and lower operational risk.</p>
 
@@ -274,17 +274,19 @@
 
             <!-- Segurança da informação -->
             <p class="summary pt so-seguranca">Profissional de segurança e infraestrutura, atuando em TI desde 2016. Hoje atuo na segurança
-                de uma rede varejista com mais de 450 filiais, centralizando logs de firewall, investigando incidentes e
-                monitorando ameaças externas como vazamento de credenciais e uso indevido da marca.</p>
-            <p class="summary pt so-seguranca">Tenho experiência com firewalls e VPN, gestão de identidades e acessos (Active Directory e
-                Entra ID, com acesso condicional), backup imutável e hardening de servidores. Desenvolvo automações em Python,
-                Shell e PowerShell que reduzem trabalho manual e diminuem o risco operacional.</p>
+                de uma rede varejista com mais de 450 filiais: opero o SIEM, centralizo os logs de firewall, investigo incidentes,
+                faço testes de intrusão autorizados com apoio de IA e monitoro ameaças externas como vazamento de credenciais
+                e uso indevido da marca.</p>
+            <p class="summary pt so-seguranca">Tenho experiência com firewalls e VPN, política de saída restritiva para servidores, gestão
+                de identidades e acessos (Active Directory e Entra ID, com acesso condicional), backup imutável e hardening.
+                Desenvolvo automações em Python, Shell e PowerShell que reduzem trabalho manual e diminuem o risco operacional.</p>
             <p class="summary en so-seguranca">Security and infrastructure professional working in IT since 2016. I currently handle
-                security for a retail chain with 450+ branches, centralizing firewall logs, investigating incidents, and
-                monitoring external threats such as leaked credentials and brand abuse.</p>
-            <p class="summary en so-seguranca">Experienced with firewalls and VPN, identity and access management (Active Directory and
-                Entra ID, including conditional access), immutable backups, and server hardening. I build Python, Shell, and
-                PowerShell automations that cut manual work and lower operational risk.</p>
+                security for a retail chain with 450+ branches: I run the SIEM, centralize firewall logs, investigate incidents,
+                perform authorized AI-assisted penetration tests, and monitor external threats such as leaked credentials and
+                brand abuse.</p>
+            <p class="summary en so-seguranca">Experienced with firewalls and VPN, default-deny egress for servers, identity and access
+                management (Active Directory and Entra ID, including conditional access), immutable backups, and hardening.
+                I build Python, Shell, and PowerShell automations that cut manual work and lower operational risk.</p>
 
             <!-- Monitoramento e observabilidade -->
             <p class="summary pt so-monitoramento">Profissional de infraestrutura com foco em monitoramento e observabilidade, atuando em TI
@@ -303,12 +305,13 @@
         <section>
             <h2><span class="pt">Competências técnicas</span><span class="en">Technical skills</span></h2>
             <ul class="skills" data-ordenar>
-                <li data-ordem="redes:4 devops:2 seguranca:5 monitoramento:5"><strong><span class="pt">Cloud e virtualização:</span><span class="en">Cloud and virtualization:</span></strong> AWS, Azure, GCP, VMware vSphere/ESXi, Hyper-V, Docker</li>
-                <li data-ordem="redes:1 devops:5 seguranca:1 monitoramento:2"><strong><span class="pt">Redes e segurança:</span><span class="en">Networking and security:</span></strong> <span class="pt">Firewall</span><span class="en">Firewalls</span> (Fortinet, Sophos), SD-WAN, VPN, Cisco, Aruba, HP, VLANs, Zero Trust, <span class="pt">análise de logs, resposta a incidentes, hardening</span><span class="en">log analysis, incident response, hardening</span></li>
-                <li data-ordem="redes:3 devops:3 seguranca:3 monitoramento:3"><strong><span class="pt">Sistemas:</span><span class="en">Systems:</span></strong> Linux (RHEL, Debian, Rocky), Windows Server, Active Directory, Entra ID, Microsoft 365</li>
-                <li data-ordem="redes:5 devops:1 seguranca:6 monitoramento:4"><strong><span class="pt">Automação e IaC:</span><span class="en">Automation and IaC:</span></strong> Terraform, CI/CD (GitHub Actions, Azure DevOps), Git, Python, Shell, PowerShell</li>
-                <li data-ordem="redes:2 devops:4 seguranca:2 monitoramento:1"><strong><span class="pt">Monitoramento e backup:</span><span class="en">Monitoring and backup:</span></strong> Datadog, SNMP, Syslog, Veeam Backup &amp; Replication</li>
-                <li data-ordem="seguranca:4 monitoramento:6"><strong><span class="pt">Processos:</span><span class="en">Processes:</span></strong> ITIL, <span class="pt">gestão de mudanças e incidentes</span><span class="en">change and incident management</span>, Datto RMM, Autotask</li>
+                <li data-ordem="redes:5 devops:2 seguranca:6 monitoramento:6"><strong><span class="pt">Cloud e virtualização:</span><span class="en">Cloud and virtualization:</span></strong> AWS, Azure, GCP, VMware vSphere/ESXi, Hyper-V, Docker</li>
+                <li data-ordem="redes:1 devops:6 seguranca:2 monitoramento:2"><strong><span class="pt">Redes:</span><span class="en">Networking:</span></strong> <span class="pt">Firewall</span><span class="en">Firewalls</span> (Fortinet, Sophos), SD-WAN, VPN, Cisco, Aruba, HP, VLANs</li>
+                <li data-ordem="redes:2 devops:5 seguranca:1 monitoramento:3"><strong><span class="pt">Segurança:</span><span class="en">Security:</span></strong> SIEM (Wazuh), FortiAnalyzer, FortiRecon, Zero Trust, <span class="pt">análise de logs, resposta a incidentes, hardening, testes de intrusão com apoio de IA, correção de vulnerabilidades</span><span class="en">log analysis, incident response, hardening, AI-assisted penetration testing, vulnerability remediation</span></li>
+                <li data-ordem="redes:4 devops:3 seguranca:4 monitoramento:4"><strong><span class="pt">Sistemas:</span><span class="en">Systems:</span></strong> Linux (RHEL, Debian, Rocky), Windows Server, Active Directory, Entra ID, Microsoft 365</li>
+                <li data-ordem="redes:6 devops:1 seguranca:7 monitoramento:5"><strong><span class="pt">Automação e IaC:</span><span class="en">Automation and IaC:</span></strong> Terraform, CI/CD (GitHub Actions, Azure DevOps), Git, Python, Shell, PowerShell</li>
+                <li data-ordem="redes:3 devops:4 seguranca:3 monitoramento:1"><strong><span class="pt">Monitoramento e backup:</span><span class="en">Monitoring and backup:</span></strong> Datadog, SNMP, Syslog, Veeam Backup &amp; Replication</li>
+                <li data-ordem="redes:7 devops:7 seguranca:5 monitoramento:7"><strong><span class="pt">Processos:</span><span class="en">Processes:</span></strong> ITIL, <span class="pt">gestão de mudanças e incidentes</span><span class="en">change and incident management</span>, Datto RMM, Autotask</li>
                 <li><strong><span class="pt">Em estudo:</span><span class="en">Currently learning:</span></strong> Kubernetes, Ansible</li>
             </ul>
         </section>
@@ -322,35 +325,47 @@
                     <div class="job-date"><span class="pt">Fev 2025 – atual</span><span class="en">Feb 2025 – present</span></div>
                 </div>
                 <ul data-ordenar>
-                    <li data-ordem="redes:1 devops:4 seguranca:5 monitoramento:2">
+                    <li data-ordem="redes:1 devops:4 seguranca:8 monitoramento:2">
                         <span class="pt">Implantei o monitoramento da rede SD-WAN de uma rede varejista com mais de 450 filiais, identificando falhas e degradação de links antes que afetassem as lojas.</span>
                         <span class="en">Rolled out SD-WAN monitoring for a retail chain with 450+ branches, catching failures and link degradation before they affected the stores.</span>
                     </li>
-                    <li data-ordem="redes:5 devops:2 seguranca:7 monitoramento:1">
+                    <li data-ordem="redes:8 devops:2 seguranca:10 monitoramento:1">
                         <span class="pt">Desenvolvi uma plataforma interna de monitoramento, em produção, que reúne em um só painel switches de cinco fabricantes, firewalls, Wi-Fi e o ambiente VMware (114 VMs), filtrando cerca de 68 mil eventos diários em cerca de 212 alertas relevantes.</span>
                         <span class="en">Developed an internal monitoring platform, now in production, that brings switches from five vendors, firewalls, Wi-Fi, and the VMware environment (114 VMs) into one dashboard, filtering about 68,000 daily events down to about 212 relevant alerts.</span>
                     </li>
-                    <li data-ordem="redes:2 devops:6 seguranca:1 monitoramento:3">
+                    <li data-ordem="redes:2 devops:8 seguranca:1 monitoramento:3">
                         <span class="pt">Centralizei os logs de firewall de todas as filiais em uma única plataforma, com alertas, relatórios e retenção para auditoria, e conduzo a investigação de incidentes de segurança.</span>
                         <span class="en">Centralized firewall logs from every branch into a single platform with alerts, reports, and audit retention, and I lead security incident investigations.</span>
                     </li>
-                    <li class="sem-devops sem-monitoramento" data-ordem="redes:4 seguranca:2">
-                        <span class="pt">Monitoro ameaças externas (vazamento de credenciais, exposição na internet e uso indevido da marca) e trato cada ocorrência até a correção.</span>
-                        <span class="en">Monitor external threats (leaked credentials, internet exposure, and brand abuse) and handle each case through to remediation.</span>
+                    <li class="sem-devops" data-ordem="redes:5 seguranca:2 monitoramento:4">
+                        <span class="pt">Implantei e opero em produção uma plataforma SIEM que centraliza e correlaciona eventos de segurança do ambiente, com alertas para resposta rápida a incidentes.</span>
+                        <span class="en">Deployed and run a production SIEM platform that centralizes and correlates security events across the environment, with alerts for fast incident response.</span>
                     </li>
-                    <li data-ordem="redes:3 devops:7 seguranca:3 monitoramento:6">
+                    <li class="sem-monitoramento" data-ordem="redes:7 devops:5 seguranca:3">
+                        <span class="pt">Realizo testes de intrusão autorizados com apoio de IA e análises de vulnerabilidade em servidores e APIs internas, encontrando falhas de controle de acesso e exposições e acompanhando a correção antes que virassem incidentes.</span>
+                        <span class="en">Run authorized AI-assisted penetration tests and vulnerability assessments on internal servers and APIs, uncovering access-control flaws and exposures and driving fixes before they became incidents.</span>
+                    </li>
+                    <li class="sem-monitoramento" data-ordem="redes:3 devops:6 seguranca:5">
+                        <span class="pt">Implantei política de saída restritiva (bloqueio por padrão) para os servidores Linux e Windows, liberando só destinos documentados e reduzindo o risco de vazamento de dados e de comunicação com servidores maliciosos.</span>
+                        <span class="en">Rolled out a default-deny egress policy for Linux and Windows servers, allowing only documented destinations and reducing the risk of data exfiltration and command-and-control traffic.</span>
+                    </li>
+                    <li class="sem-devops sem-monitoramento" data-ordem="redes:6 seguranca:4">
+                        <span class="pt">Monitoro ameaças externas (vazamento de credenciais, exposição na internet e uso indevido da marca) e trato cada ocorrência até a correção, incluindo a derrubada de conteúdos que usavam a marca indevidamente.</span>
+                        <span class="en">Monitor external threats (leaked credentials, internet exposure, and brand abuse) and handle each case through to remediation, including takedowns of content abusing the brand.</span>
+                    </li>
+                    <li data-ordem="redes:4 devops:9 seguranca:6 monitoramento:7">
                         <span class="pt">Modernizei o acesso remoto (VPN) e a autenticação dos usuários, com acesso segmentado por perfil e menor superfície de ataque.</span>
                         <span class="en">Modernized remote access (VPN) and user authentication, with role-based segmented access and a smaller attack surface.</span>
                     </li>
-                    <li class="sem-seguranca" data-ordem="redes:8 devops:1 monitoramento:7">
+                    <li class="sem-seguranca sem-redes" data-ordem="devops:1 monitoramento:8">
                         <span class="pt">Automatizei com Terraform a criação de servidores no VMware e a infraestrutura na AWS, com pipeline de CI/CD e sem credenciais fixas, substituindo processos manuais.</span>
                         <span class="en">Automated VMware server provisioning and AWS infrastructure with Terraform, delivered through a CI/CD pipeline with no static credentials, replacing manual processes.</span>
                     </li>
-                    <li data-ordem="redes:6 devops:5 seguranca:4 monitoramento:5">
+                    <li data-ordem="redes:9 devops:7 seguranca:7 monitoramento:6">
                         <span class="pt">Administro backup imutável com Veeam, garantindo a recuperação dos sistemas críticos dentro dos prazos definidos (RTO e RPO).</span>
                         <span class="en">Manage immutable Veeam backups, ensuring critical systems can be recovered within agreed RTO and RPO targets.</span>
                     </li>
-                    <li data-ordem="redes:7 devops:3 seguranca:6 monitoramento:4">
+                    <li data-ordem="redes:10 devops:3 seguranca:9 monitoramento:5">
                         <span class="pt">Criei ferramentas e scripts usados no dia a dia da operação: backup automático das configurações de firewall, gestão de mudanças (ITIL) com aprovação por e-mail e análise automatizada de logs de banco de dados.</span>
                         <span class="en">Built tools and scripts the operations team uses daily: automated firewall configuration backups, an ITIL change management system with email approvals, and automated database log analysis.</span>
                     </li>
